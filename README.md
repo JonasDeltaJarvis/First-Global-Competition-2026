@@ -2,7 +2,7 @@
 
 Robot CAD and my design work from **Igniting Innovation**, held in Incheon, Republic of Korea, 7–10 October 2026.
 
-![Full robot CAD](images/full_robot_cad.png)
+![Full robot CAD](full_robot_cad.png)
 
 ## The challenge
 The theme was wildfire prevention, mitigation and recovery. Robots collected foam balls (representing wildfire), scored them in goals, and at the end of the match climbed a structure called the Brace. Climbing multiplied the alliance's ball points, and a robot could earn bonus points by lifting a partner off the floor.
@@ -19,8 +19,8 @@ The theme was wildfire prevention, mitigation and recovery. Robots collected foa
 - Built an intake **prototype** and presented it to the team.
 - Did hands-on work on part of the **drivetrain**.
 
-![Intake CAD](images/intake_cad.png)
-![Intake prototype](images/intake_prototype.jpg)
+![Intake CAD](intake_cad.png)
+![Intake prototype](intake_prototype.jpg)
 
 ## A problem we solved
 Our robot stopped because the battery fell off. We traced this to poor battery placement.
