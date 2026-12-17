@@ -20,7 +20,7 @@ The theme was wildfire prevention, mitigation and recovery. Robots collected foa
 - Did hands-on work on part of the **drivetrain**.
 
 ![Intake CAD](intake_cad.png)
-![Intake prototype](intake_prototype.jpg)
+![Intake prototype](intake_prototype.png)
 
 ## A problem we solved
 Our robot stopped because the battery fell off. We traced this to poor battery placement.
